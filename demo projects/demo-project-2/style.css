@@ -1,0 +1,494 @@
+:root {
+    --white: #ffffff;
+    --black: #050505;
+    --gray-light: #f5f5f7;
+    --gray-dark: #86868b;
+    --gold: #c5a059;
+    --transition: all 0.5s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    color: var(--black);
+    background-color: var(--white);
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--black);
+    font-weight: 500;
+    margin: 0 20px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-actions button {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin-left: 15px;
+    position: relative;
+}
+
+.cart-count {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background: var(--black);
+    color: white;
+    font-size: 0.65rem;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    transition: transform 0.3s;
+}
+
+.cart-count.pop {
+    transform: scale(1.3);
+}
+
+/* Hero */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    gap: 50px;
+    background: var(--gray-light);
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+    line-height: 1.1;
+    margin-bottom: 24px;
+}
+
+.hero-content em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--gold);
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 700;
+    font-size: 0.8rem;
+    color: var(--gold);
+    margin-bottom: 16px;
+    display: block;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: var(--gray-dark);
+    margin-bottom: 40px;
+    max-width: 450px;
+}
+
+.hero-image {
+    flex: 1.2;
+    height: 70vh;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.btn-luxury {
+    display: inline-block;
+    padding: 18px 48px;
+    background: var(--black);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    transition: var(--transition);
+}
+
+.btn-luxury:hover {
+    background: var(--gold);
+    transform: translateY(-3px);
+}
+
+/* Product Grid */
+.collection-section {
+    padding: 120px 10%;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.section-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    margin-bottom: 12px;
+}
+
+.section-header p {
+    color: var(--gray-dark);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.product-card {
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.product-image {
+    position: relative;
+    height: 400px;
+    background: var(--gray-light);
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.product-badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: white;
+    padding: 4px 12px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-badge.sold-out {
+    background: var(--black);
+    color: white;
+    opacity: 0.7;
+}
+
+.quick-add {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: white;
+    padding: 15px;
+    transform: translateY(100%);
+    transition: var(--transition);
+}
+
+.product-card:hover .quick-add {
+    transform: translateY(0);
+}
+
+.btn-add {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--black);
+    background: none;
+    text-transform: uppercase;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-add:hover {
+    background: var(--black);
+    color: white;
+}
+
+.product-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    margin-bottom: 4px;
+}
+
+.product-info .category {
+    font-size: 0.8rem;
+    color: var(--gray-dark);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-info .price {
+    font-weight: 600;
+    margin-top: 8px;
+    font-size: 1.1rem;
+}
+
+/* FAQ Accordion (Project 16) */
+.faq-section {
+    background: var(--gray-light);
+    padding: 120px 10%;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+details {
+    background: white;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+summary {
+    padding: 24px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+summary::after {
+    content: '+';
+    font-size: 1.2rem;
+}
+
+details[open] summary::after {
+    content: '-';
+}
+
+details p {
+    padding: 0 24px 24px;
+    color: var(--gray-dark);
+}
+
+/* Newsletter (Project 5) */
+.newsletter {
+    padding: 120px 10%;
+}
+
+.newsletter-card {
+    background: var(--black);
+    color: white;
+    padding: 80px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.newsletter-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+}
+
+.newsletter-form {
+    display: flex;
+    max-width: 600px;
+    margin: 40px auto 0;
+    gap: 10px;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 16px 24px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.newsletter-form button {
+    padding: 16px 32px;
+    background: white;
+    border: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+/* Cart Drawer (Project 21) */
+.cart-drawer {
+    position: fixed;
+    right: 0;
+    top: 0;
+    height: 100vh;
+    width: 450px;
+    background: white;
+    z-index: 2000;
+    transform: translateX(100%);
+    transition: var(--transition);
+    box-shadow: -10px 0 50px rgba(0, 0, 0, 0.1);
+}
+
+.cart-drawer.open {
+    transform: translateX(0);
+}
+
+.drawer-content {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.drawer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.drawer-header h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+#close-cart {
+    font-size: 2rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.cart-items {
+    flex: 1;
+    border-top: 1px solid var(--gray-light);
+    padding: 20px 0;
+}
+
+.empty-msg {
+    text-align: center;
+    color: var(--gray-dark);
+    margin-top: 40px;
+}
+
+/* Credit Card (Project 10) */
+.checkout-form {
+    border-top: 1px solid var(--gray-light);
+    padding-top: 30px;
+}
+
+.checkout-form h3 {
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.credit-card-preview {
+    background: linear-gradient(135deg, #1a1a1a, #333);
+    color: white;
+    padding: 24px;
+    border-radius: 16px;
+    margin-bottom: 24px;
+    height: 140px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.credit-card-preview .chip {
+    width: 35px;
+    height: 25px;
+    background: #c5a059;
+    border-radius: 4px;
+}
+
+.credit-card-preview .number {
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+}
+
+.full-width {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding-top: 120px;
+        height: auto;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .cart-drawer {
+        width: 100%;
+    }
+}

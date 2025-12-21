@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Veloire - Curated luxury for the modern aesthetic.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Veloire | Digital Boutique</title>
+</head>
+
+<body>
+    <!-- Navbar (Project 19 synthesis) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">VELOIRE</div>
+            <div class="nav-links">
+                <a href="#collections">Collections</a>
+                <a href="#about">Journal</a>
+                <a href="#faq">Support</a>
+            </div>
+            <div class="nav-actions">
+                <button id="search-btn">🔍</button>
+                <button id="cart-btn">
+                    👜 <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section (Project 11/19 synthesis) -->
+        <section class="hero">
+            <div class="hero-content">
+                <span class="eyebrow">Spring Collection 2025</span>
+                <h1>A New Era of <br><em>Timeless</em> Design</h1>
+                <p>Curated essentials for the discerning individual.</p>
+                <a href="#collections" class="btn-luxury">Explore Now</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1200&auto=format&fit=crop"
+                    alt="Luxury Store">
+            </div>
+        </section>
+
+        <!-- Product Grid (Project 13/3 synthesis) -->
+        <section id="collections" class="collection-section">
+            <div class="section-header">
+                <h2>The Essentials</h2>
+                <p>Limited run pieces, crafted with precision.</p>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product Card -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=400&auto=format&fit=crop"
+                            alt="Product">
+                        <span class="product-badge">Limited</span>
+                        <div class="quick-add">
+                            <button class="btn-add" onclick="updateCart(1)">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Onyx Timepiece</h3>
+                        <p class="category">Accessories</p>
+                        <p class="price">$450.00</p>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=400&auto=format&fit=crop"
+                            alt="Product">
+                        <div class="quick-add">
+                            <button class="btn-add" onclick="updateCart(1)">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Crimson Velocity</h3>
+                        <p class="category">Footwear</p>
+                        <p class="price">$220.00</p>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1526170315870-75c17ff1f93a?q=80&w=400&auto=format&fit=crop"
+                            alt="Product">
+                        <span class="product-badge sold-out">Restocking Soon</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Arctic Lens</h3>
+                        <p class="category">Eyewear</p>
+                        <p class="price">$310.00</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- FAQ Accordion (Project 16 synthesis) -->
+        <section id="faq" class="faq-section">
+            <div class="section-header">
+                <h2>Concierge</h2>
+                <p>Common inquiries & guidance.</p>
+            </div>
+            <div class="faq-container">
+                <details>
+                    <summary>Shipping & Global Logistics</summary>
+                    <p>We provide insured white-glove delivery to over 150 countries. Express orders typically arrive
+                        within 2-4 business days.</p>
+                </details>
+                <details>
+                    <summary>Sustainable Craftsmanship</summary>
+                    <p>Every Veloire piece is crafted following strict ethical guidelines, utilizing recycled materials
+                        and carbon-neutral processes.</p>
+                </details>
+                <details>
+                    <summary>Returns & Exchanges</summary>
+                    <p>We offer a 30-day window for complimentary returns, provided the item remains in its original,
+                        pristine condition.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- Newsletter (Project 5 synthesis) -->
+        <section class="newsletter">
+            <div class="newsletter-card glass">
+                <h2>Join the Circle</h2>
+                <p>Be the first to hear about curated drops and exclusive events.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Checkout Sidebar (Project 10/21 synthesis) -->
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="drawer-content">
+            <div class="drawer-header">
+                <h2>Your Bag</h2>
+                <button id="close-cart">×</button>
+            </div>
+            <div class="cart-items">
+                <p class="empty-msg">Your bag is currently empty.</p>
+            </div>
+            <div class="checkout-form">
+                <h3>Payment Method</h3>
+                <div class="credit-card-preview glass">
+                    <div class="chip"></div>
+                    <div class="number">**** **** **** 1234</div>
+                    <div class="card-footer">
+                        <span>Luxe Member</span>
+                        <span>12/26</span>
+                    </div>
+                </div>
+                <button class="btn-luxury full-width">Secure Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let cartCount = 0;
+        const cartBadge = document.querySelector('.cart-count');
+        const cartDrawer = document.getElementById('cart-drawer');
+        const cartBtn = document.getElementById('cart-btn');
+        const closeCart = document.getElementById('close-cart');
+
+        function updateCart(amt) {
+            cartCount += amt;
+            cartBadge.textContent = cartCount;
+            cartBadge.classList.add('pop');
+            setTimeout(() => cartBadge.classList.remove('pop'), 300);
+        }
+
+        cartBtn.onclick = () => cartDrawer.classList.add('open');
+        closeCart.onclick = () => cartDrawer.classList.remove('open');
+    </script>
+</body>
+
+</html>

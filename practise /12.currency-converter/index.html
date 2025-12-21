@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quick and accurate currency conversion with real-time rates.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Global Currency Converter | Secure & Fast</title>
+</head>
+
+<body>
+  <main class="container">
+    <section class="converter-card">
+      <header>
+        <h1>Currency Converter</h1>
+        <p class="subtitle">Real-time exchange rates powered by <span>Open Exchange</span></p>
+      </header>
+
+      <div class="converter-body">
+        <div class="input-section">
+          <label for="amount">Amount</label>
+          <div class="amount-input-wrapper">
+            <span class="currency-symbol">$</span>
+            <input type="number" id="amount" placeholder="1,000.00" value="1000">
+          </div>
+        </div>
+
+        <div class="selection-grid">
+          <div class="selection-box">
+            <label>From</label>
+            <div class="select-wrapper">
+              <select id="sourceCurrency">
+                <option value="USD" selected>USD - US Dollar</option>
+                <option value="EUR">EUR - Euro</option>
+                <option value="GBP">GBP - British Pound</option>
+                <option value="JPY">JPY - Japanese Yen</option>
+                <option value="AUD">AUD - Australian Dollar</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="swap-btn" aria-label="Swap Currencies">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="m16 3 4 4-4 4" />
+              <path d="M20 7H4" />
+              <path d="m8 21-4-4 4-4" />
+              <path d="M4 17h16" />
+            </svg>
+          </button>
+
+          <div class="selection-box">
+            <label>To</label>
+            <div class="select-wrapper">
+              <select id="targetCurrency">
+                <option value="EUR" selected>EUR - Euro</option>
+                <option value="USD">USD - US Dollar</option>
+                <option value="GBP">GBP - British Pound</option>
+                <option value="JPY">JPY - Japanese Yen</option>
+                <option value="AUD">AUD - Australian Dollar</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="result-section">
+          <div class="result-label">Converted Amount</div>
+          <div class="result-value">924.50 <span class="target-symbol">EUR</span></div>
+        </div>
+
+        <button class="convert-btn">Convert Now</button>
+      </div>
+
+      <footer>
+        <p>Last updated: <span>Oct 24, 2024, 15:30 UTC</span></p>
+      </footer>
+    </section>
+  </main>
+</body>
+
+</html>

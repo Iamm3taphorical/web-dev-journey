@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premium loading states and skeleton UI components.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Nexus | Loading Architecture</title>
+</head>
+
+<body>
+  <main class="container">
+    <header class="page-header">
+      <span class="badge">Component Lab</span>
+      <h1>Loading States</h1>
+      <p>Seamless transitions and skeleton UI architecture.</p>
+    </header>
+
+    <div class="component-grid">
+      <section class="loading-section">
+        <div class="label">Circular Progress</div>
+        <div class="progress-container">
+          <div class="circular-progress">
+            <div class="inner-circle"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="loading-section">
+        <div class="label">Profile Skeleton</div>
+        <div class="skeleton-profile">
+          <div class="skeleton-avatar shimmer"></div>
+          <div class="skeleton-info">
+            <div class="skeleton-line short shimmer"></div>
+            <div class="skeleton-line shimmer"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="loading-section">
+        <div class="label">Card Skeleton</div>
+        <article class="skeleton-card">
+          <div class="skeleton-media shimmer"></div>
+          <div class="card-content">
+            <div class="skeleton-line short shimmer"></div>
+            <div class="skeleton-line shimmer"></div>
+            <div class="skeleton-line shimmer"></div>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+</body>
+
+</html>

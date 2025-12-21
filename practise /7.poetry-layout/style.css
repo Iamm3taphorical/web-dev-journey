@@ -1,0 +1,90 @@
+:root {
+  --bg-color: #fcfbf7;
+  --text-primary: #1a1a1b;
+  --text-muted: #5d5d5e;
+  --accent-color: #8b4513;
+  --border-color: #e5e1da;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Lora', serif;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 640px;
+  margin: 120px auto;
+  padding: 0 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.poem-wrapper {
+  width: 100%;
+  text-align: center;
+}
+
+header {
+  margin-bottom: 64px;
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--text-primary);
+  letter-spacing: -1px;
+  margin-bottom: 8px;
+}
+
+.author {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+}
+
+.poem-body {
+  display: inline-block;
+  text-align: left;
+  position: relative;
+  padding: 0 40px;
+}
+
+.stanza {
+  margin-bottom: 32px;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+}
+
+.ornament {
+  margin-top: 64px;
+  font-size: 2rem;
+  color: var(--accent-color);
+  opacity: 0.3;
+}
+
+@media (max-width: 640px) {
+  .container {
+    margin: 80px auto;
+    padding: 0 24px;
+  }
+
+  .title {
+    font-size: 2.75rem;
+  }
+
+  .stanza {
+    font-size: 1.15rem;
+  }
+}

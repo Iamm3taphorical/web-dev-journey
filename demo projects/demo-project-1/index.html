@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lumina - The ultimate productivity and growth dashboard.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Lumina | Intelligence Dashboard</title>
+</head>
+
+<body class="loading">
+    <!-- Skeleton Overlay (Project 22) -->
+    <div id="skeleton-overlay" class="skeleton-screen">
+        <aside class="skeleton-sidebar shimmer"></aside>
+        <main class="skeleton-main">
+            <header class="skeleton-header shimmer"></header>
+            <div class="skeleton-grid">
+                <div class="skeleton-widget shimmer"></div>
+                <div class="skeleton-widget shimmer"></div>
+                <div class="skeleton-widget shimmer"></div>
+                <div class="skeleton-widget shimmer"></div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Main Content -->
+    <div class="app-container">
+        <!-- Sidebar (Project 0, 1, 2) -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">L</div>
+                <span>Lumina</span>
+            </div>
+
+            <div class="user-profile">
+                <div class="profile-avatar glass">
+                    <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=200&auto=format&fit=crop"
+                        alt="User">
+                    <span class="status-indicator"></span>
+                </div>
+                <h3>Alex Rivers</h3>
+                <p>Digital Strategist</p>
+                <div class="badge-row">
+                    <span class="badge pro">PRO</span>
+                    <span class="badge verified">Verified</span>
+                </div>
+            </div>
+
+            <nav class="side-nav">
+                <a href="#" class="active">Overview</a>
+                <a href="#">Projects</a>
+                <a href="#">Analytics</a>
+                <a href="#">Settings</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="social-links">
+                    <a href="#">𝕏</a>
+                    <a href="#">in</a>
+                    <a href="#">gh</a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Dashboard -->
+        <main class="dashboard-main">
+            <header class="top-bar">
+                <div class="greeting">
+                    <h1>Good morning, Alex.</h1>
+                    <p>You have 5 tasks to complete today.</p>
+                </div>
+                <div class="top-actions">
+                    <button class="btn-icon">🔔</button>
+                    <button class="btn secondary" id="open-upgrade">Upgrade</button>
+                    <button class="btn primary" id="open-modal">+ New Task</button>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <!-- Todo Widget (Project 9) -->
+                <section class="widget glass todo-widget">
+                    <div class="widget-header">
+                        <h2>Focus List</h2>
+                        <span class="count">3/5</span>
+                    </div>
+                    <ul class="todo-list">
+                        <li class="completed">
+                            <input type="checkbox" checked readonly>
+                            <span>Modernize Portfolio Code</span>
+                        </li>
+                        <li>
+                            <input type="checkbox">
+                            <span>Review Dashboard UX</span>
+                        </li>
+                        <li>
+                            <input type="checkbox">
+                            <span>Client Strategy Meeting</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Activity Timeline (Project 4) -->
+                <section class="widget glass timeline-widget">
+                    <div class="widget-header">
+                        <h2>Recent Activity</h2>
+                    </div>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="dot primary"></span>
+                            <div class="content">
+                                <h4>Pushed to Main</h4>
+                                <p>v2.4 successfully deployed</p>
+                                <small>2h ago</small>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="dot secondary"></span>
+                            <div class="content">
+                                <h4>New Design Review</h4>
+                                <p>Requested by Marketing</p>
+                                <small>5h ago</small>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Stats/Currency synthesis (Project 12/Stats) -->
+                <section class="widget glass stats-widget">
+                    <div class="widget-header">
+                        <h2>Quick Insights</h2>
+                    </div>
+                    <div class="stats-row">
+                        <div class="stat-card">
+                            <small>Productivity</small>
+                            <strong>84%</strong>
+                            <div class="stat-progress">
+                                <div style="width: 84%"></div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <small>Global Reach</small>
+                            <strong>12.4k</strong>
+                            <span class="trend up">↑ 8%</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Featured Card/Blog synthesis (Project 3/13) -->
+                <section class="widget glass featured-widget">
+                    <div class="card-image shimmer-container">
+                        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=400&auto=format&fit=crop"
+                            alt="Workspace">
+                        <div class="card-overlay">
+                            <span>Design</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Future of Remote Work</h3>
+                        <p>Exploring the next decade of digital collaboration.</p>
+                        <a href="#" class="read-more">Learn more →</a>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Task Modal (Project 21) -->
+    <div id="modal-overlay" class="modal-overlay">
+        <div class="modal-card glass">
+            <button class="close-modal">×</button>
+            <div class="modal-header">
+                <h2>Add New Task</h2>
+                <p>What are we working on next?</p>
+            </div>
+            <form class="modal-form">
+                <div class="form-group">
+                    <label>Task Title</label>
+                    <input type="text" placeholder="e.g. Design System Update">
+                </div>
+                <div class="form-group">
+                    <label>Priority</label>
+                    <div class="priority-chips">
+                        <span class="chip active">Low</span>
+                        <span class="chip">Medium</span>
+                        <span class="chip">High</span>
+                    </div>
+                </div>
+                <button type="button" class="btn primary full-width">Create Task</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Simulation of loading states (Project 22)
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.body.classList.remove('loading');
+                document.getElementById('skeleton-overlay').style.opacity = '0';
+                setTimeout(() => {
+                    document.getElementById('skeleton-overlay').style.display = 'none';
+                }, 500);
+            }, 1500);
+        });
+
+        // Modal Management (Project 21)
+        const modal = document.getElementById('modal-overlay');
+        const openBtn = document.getElementById('open-modal');
+        const closeBtn = document.querySelector('.close-modal');
+
+        openBtn.onclick = () => modal.classList.add('active');
+        closeBtn.onclick = () => modal.classList.remove('active');
+        window.onclick = (e) => { if (e.target == modal) modal.classList.remove('active'); }
+    </script>
+</body>
+
+</html>

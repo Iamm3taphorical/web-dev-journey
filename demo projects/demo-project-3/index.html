@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wanderlust - Map your journey, share your world.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,600&family=Inter:wght@400;600&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Wanderlust | Explorer Feed</title>
+</head>
+
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Dashboard (Project 0, 1, 20 synthesis) -->
+        <aside class="passport-sidebar">
+            <div class="sidebar-header">
+                <div class="logo">W</div>
+                <span>Wanderlust</span>
+            </div>
+
+            <div class="user-passport glass">
+                <div class="avatar">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
+                        alt="Explorer">
+                </div>
+                <h3>Julian Vane</h3>
+                <p>Global Nomad</p>
+                <div class="stats">
+                    <div class="stat"><strong>42</strong><span>Countries</span></div>
+                    <div class="stat"><strong>156</strong><span>Stories</span></div>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" class="active">Discover Feed</a>
+                <a href="#">Your Map</a>
+                <a href="#">Expeditions</a>
+                <a href="#">Achievements</a>
+            </nav>
+
+            <div class="achievements-preview">
+                <h4>Stamps Earned</h4>
+                <div class="stamps-row">
+                    <div class="stamp" title="Asia Master">🌏</div>
+                    <div class="stamp" title="Alpine Crawler">🏔️</div>
+                    <div class="stamp" title="Desert King">🌵</div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Explorer Feed -->
+        <main class="feed-main">
+            <!-- Hero Overlay Header (Project 8/19 synthesis) -->
+            <header class="explorer-header">
+                <div class="hero-text">
+                    <h1>The world is <em>waiting</em></h1>
+                    <p>Discover hidden gems curated by the global explorer community.</p>
+                </div>
+                <div class="search-bar glass">
+                    <input type="text" placeholder="Search for your next adventure...">
+                    <button>Search</button>
+                </div>
+            </header>
+
+            <!-- Masonry Gallery (Project 18 synthesis) -->
+            <section class="gallery-section">
+                <div class="gallery-grid">
+                    <!-- Photo Card -->
+                    <figure class="gallery-item large">
+                        <img src="https://images.unsplash.com/photo-1506929662033-75393ca9943b?q=80&w=800&auto=format&fit=crop"
+                            alt="Maldives">
+                        <figcaption class="glass">
+                            <h3>Crystal Lagoons</h3>
+                            <p>Maldives • Asia</p>
+                        </figcaption>
+                    </figure>
+
+                    <!-- Quote Card (Project 7 synthesis) -->
+                    <div class="quote-card glass">
+                        <blockquote>"Not all those who wander are lost."</blockquote>
+                        <cite>— J.R.R. Tolkien</cite>
+                    </div>
+
+                    <figure class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=800&auto=format&fit=crop"
+                            alt="Lake">
+                        <figcaption class="glass">
+                            <h3>Silent Peaks</h3>
+                            <p>Swiss Alps • Europe</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item tall">
+                        <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=800&auto=format&fit=crop"
+                            alt="Venice">
+                        <figcaption class="glass">
+                            <h3>Golden Hour</h3>
+                            <p>Venice • Italy</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1528127269322-539801943592?q=80&w=800&auto=format&fit=crop"
+                            alt="Vietnam">
+                        <figcaption class="glass">
+                            <h3>Dragon Highlands</h3>
+                            <p>Sapa • Vietnam</p>
+                        </figcaption>
+                    </figure>
+
+                    <!-- Destination Card (Project 13 synthesis) -->
+                    <div class="dest-card-widget glass">
+                        <div class="dest-badge">Featured</div>
+                        <h3>Bali, Indonesia</h3>
+                        <p>Tropical Paradise awaits.</p>
+                        <div class="dest-meta">
+                            <span>☀️ 28°C</span>
+                            <span>✈️ 12h Flight</span>
+                        </div>
+                        <button class="btn-action">Plan Trip</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Registration Popup (Project 8/21 synthesis) -->
+    <div class="modal-overlay" id="reg-modal">
+        <div class="modal-card auth-card glass">
+            <h2>Start your Journey</h2>
+            <p>Join 50k+ global explorers sharing their world.</p>
+            <form class="auth-form">
+                <input type="text" placeholder="Username">
+                <input type="email" placeholder="Email Address">
+                <input type="password" placeholder="Create Password">
+                <button type="submit" class="btn-primary">Create Passport</button>
+            </form>
+            <p class="switch-link">Already a member? <a href="#">Sign In</a></p>
+            <button class="close-btn">&times;</button>
+        </div>
+    </div>
+
+    <script>
+        // Immersive entry animation
+        window.addEventListener('load', () => {
+            document.body.classList.add('loaded');
+
+            // Show registration after 5 seconds if not logged in (Project 21 delayed logic)
+            setTimeout(() => {
+                document.getElementById('reg-modal').classList.add('active');
+            }, 5000);
+        });
+
+        document.querySelector('.close-btn').onclick = () => {
+            document.getElementById('reg-modal').classList.remove('active');
+        };
+    </script>
+</body>
+
+</html>

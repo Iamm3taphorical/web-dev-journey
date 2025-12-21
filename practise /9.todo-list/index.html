@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Stay organized with this modern, interactive Todo List app.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Task Master | Todo App</title>
+</head>
+
+<body>
+  <main class="container">
+    <section class="todo-card">
+      <header>
+        <h1>My Tasks</h1>
+        <p class="subtitle">Stay focused and organized today.</p>
+      </header>
+
+      <div class="add-task-bar">
+        <input type="text" placeholder="Add a new task..." aria-label="New Task">
+        <button class="add-btn">Add</button>
+      </div>
+
+      <div class="list-header">
+        <h3>Today's Focus</h3>
+        <span class="count">7 Tasks</span>
+      </div>
+
+      <ul id="todo-list">
+        <li class="todo-item">
+          <div class="todo-main">
+            <label class="checkbox-container">
+              <input type="checkbox">
+              <span class="checkmark"></span>
+            </label>
+            <span class="task-text">Buy organic groceries</span>
+          </div>
+          <div class="todo-actions">
+            <button class="action-btn edit" aria-label="Edit"><img src="edit.svg" alt=""></button>
+            <button class="action-btn delete" aria-label="Delete"><img src="delete.svg" alt=""></button>
+          </div>
+        </li>
+
+        <li class="todo-item completed">
+          <div class="todo-main">
+            <label class="checkbox-container">
+              <input type="checkbox" checked>
+              <span class="checkmark"></span>
+            </label>
+            <span class="task-text">Evening dog walk</span>
+          </div>
+          <div class="todo-actions">
+            <button class="action-btn edit" aria-label="Edit"><img src="edit.svg" alt=""></button>
+            <button class="action-btn delete" aria-label="Delete"><img src="delete.svg" alt=""></button>
+          </div>
+        </li>
+
+        <li class="todo-item">
+          <div class="todo-main">
+            <label class="checkbox-container">
+              <input type="checkbox">
+              <span class="checkmark"></span>
+            </label>
+            <span class="task-text">Complete project roadmap</span>
+          </div>
+          <div class="todo-actions">
+            <button class="action-btn edit" aria-label="Edit"><img src="edit.svg" alt=""></button>
+            <button class="action-btn delete" aria-label="Delete"><img src="delete.svg" alt=""></button>
+          </div>
+        </li>
+
+        <li class="todo-item">
+          <div class="todo-main">
+            <label class="checkbox-container">
+              <input type="checkbox">
+              <span class="checkmark"></span>
+            </label>
+            <span class="task-text">Call the family dentist</span>
+          </div>
+          <div class="todo-actions">
+            <button class="action-btn edit" aria-label="Edit"><img src="edit.svg" alt=""></button>
+            <button class="action-btn delete" aria-label="Delete"><img src="delete.svg" alt=""></button>
+          </div>
+        </li>
+
+        <li class="todo-item">
+          <div class="todo-main">
+            <label class="checkbox-container">
+              <input type="checkbox">
+              <span class="checkmark"></span>
+            </label>
+            <span class="task-text">Kitchen deep cleaning</span>
+          </div>
+          <div class="todo-actions">
+            <button class="action-btn edit" aria-label="Edit"><img src="edit.svg" alt=""></button>
+            <button class="action-btn delete" aria-label="Delete"><img src="delete.svg" alt=""></button>
+          </div>
+        </li>
+
+        <li class="todo-item">
+          <div class="todo-main">
+            <label class="checkbox-container">
+              <input type="checkbox">
+              <span class="checkmark"></span>
+            </label>
+            <span class="task-text">Read 10 pages of Atomic Habits</span>
+          </div>
+          <div class="todo-actions">
+            <button class="action-btn edit" aria-label="Edit"><img src="edit.svg" alt=""></button>
+            <button class="action-btn delete" aria-label="Delete"><img src="delete.svg" alt=""></button>
+          </div>
+        </li>
+
+        <li class="todo-item completed">
+          <div class="todo-main">
+            <label class="checkbox-container">
+              <input type="checkbox" checked>
+              <span class="checkmark"></span>
+            </label>
+            <span class="task-text">Process morning emails</span>
+          </div>
+          <div class="todo-actions">
+            <button class="action-btn edit" aria-label="Edit"><img src="edit.svg" alt=""></button>
+            <button class="action-btn delete" aria-label="Delete"><img src="delete.svg" alt=""></button>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+
+</html>
